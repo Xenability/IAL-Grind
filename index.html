@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jan 2027 IAL Grind Tracker</title>
 <meta name="description" content="A focused study tracker for your January 2027 IAL exams: countdown, daily goals, past papers, mistake log and focus timer.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>馃摑</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -252,6 +252,120 @@ details{margin-top:12px}summary{cursor:pointer;font-weight:600;color:var(--mut);
 @media(prefers-reduced-motion:reduce),body.rm{*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}}
 body.rm *,body.rm *:before,body.rm *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 body.rm .rv{opacity:1;transform:none}
+
+/* ================= VISUAL REFINEMENT ================= */
+:root{--r:20px;--shadow:0 16px 42px rgba(0,0,0,.24)}
+main{max-width:1280px;padding:30px clamp(18px,3vw,36px)}
+.top{padding:14px clamp(18px,3vw,34px);box-shadow:0 8px 26px rgba(0,0,0,.08)}
+.top h2{font-size:24px;letter-spacing:-.025em}
+.card{padding:25px;border-radius:22px;background:linear-gradient(155deg,color-mix(in srgb,var(--surface) 96%,var(--acc) 4%),var(--surface));box-shadow:0 10px 28px rgba(0,0,0,.10);margin-bottom:20px}
+.card:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(0,0,0,.14);border-color:color-mix(in srgb,var(--acc) 46%,var(--line))}
+.card h3{font-size:21px;letter-spacing:-.02em;margin-bottom:4px}
+.stats{gap:15px;margin-bottom:20px}
+.stat{min-height:130px;padding:20px;border-radius:20px;background:linear-gradient(145deg,var(--surface),color-mix(in srgb,var(--surface2) 72%,var(--surface)));box-shadow:0 10px 26px rgba(0,0,0,.10)}
+.stat b{font-size:35px;letter-spacing:-.04em}
+.stat .si{width:39px;height:39px;border-radius:13px}
+.hero{padding:clamp(28px,4vw,48px);border-radius:28px;box-shadow:0 18px 48px rgba(0,0,0,.16)}
+.hero h1{letter-spacing:-.035em}
+.quote{line-height:1.45}
+.sbar{padding:15px 16px;border-radius:16px;margin-bottom:10px}
+.prog{height:10px;border-radius:99px}
+.btn{padding:10px 17px;border-radius:13px}
+input[type=number],input[type=text],input[type=date],input[type=time],select{padding:10px 13px;border-radius:12px;min-height:42px}
+.view.on>.card:last-child{margin-bottom:8px}
+.row{gap:18px}
+/* Past paper library: one roomy year panel containing its three sittings */
+.paper-page-intro{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 4px 26px}
+.paper-page-intro h1{font-size:clamp(30px,4vw,42px);letter-spacing:-.04em;margin:5px 0 7px}
+.paper-page-intro p{margin:0;color:var(--mut);font-size:16px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--acc)}
+.paper-intro-mark{width:64px;height:64px;display:grid;place-items:center;border-radius:20px;background:var(--grad);color:var(--accInk);box-shadow:0 12px 30px -10px var(--glow)}
+.paper-intro-mark .i{width:28px;height:28px}
+.paper-subject{padding:26px;margin:0 0 22px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,color-mix(in srgb,var(--surface) 94%,var(--acc) 6%),var(--surface));box-shadow:0 14px 36px rgba(0,0,0,.12);transition:border-color .25s,transform .25s,box-shadow .25s}
+.paper-subject:hover{border-color:color-mix(in srgb,var(--acc) 42%,var(--line));box-shadow:0 18px 42px rgba(0,0,0,.15)}
+.paper-subject-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.paper-code{min-width:66px;height:62px;padding:0 10px;display:grid;place-items:center;border-radius:18px;background:color-mix(in srgb,var(--subject-color) 25%,var(--surface2));border:1px solid color-mix(in srgb,var(--subject-color) 65%,transparent);font-size:13px;font-weight:800;letter-spacing:.02em;color:var(--ink)}
+.paper-subject-title{flex:1 1 220px;min-width:0}
+.paper-subject-title h3{font:800 23px/1.15 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.025em}
+.paper-subject-title p{margin:6px 0 0;color:var(--mut);font-size:13px}
+.paper-confidence{display:grid;gap:6px;color:var(--mut);font-size:12px;font-weight:700;min-width:min(220px,100%)}
+.paper-confidence select{width:100%;font-size:13px;color:var(--ink)}
+.paper-progress-row{display:flex;align-items:center;gap:18px;margin:22px 0 20px;padding:16px 18px;border:1px solid var(--line);border-radius:17px;background:color-mix(in srgb,var(--bg2) 78%,transparent)}
+.paper-progress-track{flex:1;min-width:80px}
+.paper-progress-track .prog{height:11px}
+.paper-progress-copy,.paper-average{display:grid;gap:2px;white-space:nowrap}
+.paper-progress-copy strong,.paper-average strong{font:800 20px "Bricolage Grotesque",system-ui,sans-serif}
+.paper-progress-copy span,.paper-average span{font-size:11px;color:var(--mut)}
+.paper-average{min-width:100px;padding-left:17px;border-left:1px solid var(--line)}
+.paper-year-list{display:grid;gap:12px}
+.paper-year{margin:0;border:1px solid var(--line);border-radius:19px;background:color-mix(in srgb,var(--bg2) 76%,transparent);overflow:hidden}
+.paper-year-summary{display:flex;align-items:center;gap:13px;padding:17px 19px;list-style:none;cursor:pointer;transition:background .2s}
+.paper-year-summary::-webkit-details-marker{display:none}
+.paper-year-summary:hover{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.paper-year-number{font:800 25px/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.04em;color:var(--acc);min-width:66px}
+.paper-year-label{font-weight:700}
+.paper-year-count{margin-left:auto;color:var(--mut);font-size:12px;font-weight:600;white-space:nowrap}
+.paper-chevron{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--surface);color:var(--mut);transition:transform .25s,background .25s}
+.paper-year[open] .paper-chevron{transform:rotate(180deg);background:color-mix(in srgb,var(--acc) 15%,var(--surface));color:var(--acc)}
+.paper-month-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding:0 16px 16px}
+.paper-tile{min-width:0;min-height:116px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;padding:17px 18px;text-align:left;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);box-shadow:0 5px 16px rgba(0,0,0,.06);transition:transform .2s,border-color .2s,box-shadow .2s,background .2s}
+.paper-tile:hover{transform:translateY(-3px);border-color:var(--acc);box-shadow:0 12px 24px -10px var(--glow)}
+.paper-tile-month{text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--mut)}
+.paper-tile strong{font:800 25px/1.05 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.035em}
+.paper-tile-state{font-size:12px;font-weight:650;color:var(--mut)}
+.paper-tile.is-pending{border-style:dashed}
+.paper-tile.is-done{background:color-mix(in srgb,var(--good) 10%,var(--surface));border-color:color-mix(in srgb,var(--good) 38%,var(--line))}
+.paper-tile.is-done .paper-tile-state,.paper-tile.is-strong .paper-tile-state{color:var(--good)}
+.paper-tile.is-strong{background:color-mix(in srgb,var(--good) 13%,var(--surface));border-color:color-mix(in srgb,var(--good) 48%,var(--line))}
+.paper-tile.is-mid{background:color-mix(in srgb,var(--warn) 12%,var(--surface));border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
+.paper-tile.is-mid .paper-tile-state{color:var(--warn)}
+.paper-tile.is-low{background:color-mix(in srgb,var(--bad) 10%,var(--surface));border-color:color-mix(in srgb,var(--bad) 42%,var(--line))}
+.paper-tile.is-low .paper-tile-state{color:var(--bad)}
+.paper-extra{margin-top:16px;padding:17px;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--bg2) 72%,transparent)}
+.paper-extra-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 14px}
+.paper-extra-title>div{display:grid;gap:3px}
+.paper-extra-title b{font-size:14px}
+.paper-extra-title span{font-size:11px;color:var(--mut)}
+.paper-extra-title>span{font-weight:700;white-space:nowrap}
+.paper-empty{padding:24px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:16px}
+.paper-add-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:18px;padding:17px 18px;border:1px dashed color-mix(in srgb,var(--acc) 42%,var(--line));border-radius:17px;background:color-mix(in srgb,var(--acc) 5%,transparent)}
+.paper-add-row>div:first-child{display:grid;gap:3px}
+.paper-add-row b{font-size:14px}
+.paper-add-row span{color:var(--mut);font-size:12px}
+.paper-add-controls{display:flex;gap:8px;flex:1 1 320px;justify-content:flex-end}
+.paper-add-controls input{flex:1;min-width:140px}
+@media(max-width:860px){
+ main{padding:20px 14px 104px}
+ .card{padding:20px;border-radius:19px}
+ .stat{min-height:112px;padding:16px}
+ .hero{padding:28px 22px}
+ .paper-subject{padding:18px;border-radius:20px}
+ .paper-subject-head{gap:12px}
+ .paper-confidence{flex:1 1 100%;min-width:100%}
+ .paper-progress-row{gap:11px;padding:13px}
+ .paper-average{min-width:82px;padding-left:11px}
+ .paper-year-summary{padding:15px 13px;gap:9px}
+ .paper-year-number{min-width:56px;font-size:22px}
+ .paper-year-count{font-size:11px}
+ .paper-month-grid{gap:8px;padding:0 10px 10px}
+ .paper-tile{min-height:105px;padding:12px 10px;border-radius:13px}
+ .paper-tile strong{font-size:22px}
+ .paper-tile-state{font-size:10px}
+ .paper-add-row{align-items:stretch}
+ .paper-add-controls{flex-basis:100%}
+}
+@media(max-width:420px){
+ .paper-progress-copy strong,.paper-average strong{font-size:17px}
+ .paper-progress-copy span,.paper-average span{font-size:10px}
+ .paper-year-label{font-size:13px}
+ .paper-year-number{min-width:48px;font-size:20px}
+ .paper-year-count{font-size:10px}
+ .paper-tile{min-height:98px;padding:10px 8px}
+ .paper-tile-month{font-size:9px}
+ .paper-tile strong{font-size:20px}
+ .paper-tile-state{font-size:9px}
+}
+
 </style>
 </head>
 <body class="land">
@@ -281,7 +395,7 @@ body.rm .rv{opacity:1;transform:none}
    <div class="mini"><div><span class="sm mut">Subjects</span><b>6</b></div><div><span class="sm mut">Streak</span><b id="lp-s">0</b></div><div><span class="sm mut">Papers done</span><b id="lp-p">0</b></div></div>
   </div>
  </section>
- <section class="lsec" id="lf"><h2 class="rv">Everything you need. Nothing you don’t.</h2><p class="sub rv">Every tool is built around one goal: more marks, less stress.</p>
+ <section class="lsec" id="lf"><h2 class="rv">Everything you need. Nothing you don鈥檛.</h2><p class="sub rv">Every tool is built around one goal: more marks, less stress.</p>
   <div class="fgrid">
    <div class="fcard rv"><div class="ic" data-i="clock"></div><h3>Live countdown</h3><p class="mut">See exactly how many days remain and how much of today is left.</p></div>
    <div class="fcard rv"><div class="ic" data-i="check"></div><h3>Smart daily goals</h3><p class="mut">Suggestions ranked by exam date, papers remaining and your confidence.</p></div>
@@ -294,7 +408,7 @@ body.rm .rv{opacity:1;transform:none}
   <div class="steps"><div class="step rv"><h3>Plan</h3><p class="mut">Accept the suggested goals or add your own for the day.</p></div><div class="step rv"><h3>Focus</h3><p class="mut">Run a focus session on a goal. Time logs automatically.</p></div><div class="step rv"><h3>Review</h3><p class="mut">Log scores and mistakes, redo weak papers, watch your streak grow.</p></div></div></section>
  <section class="lsec" id="lt"><h2 class="rv">Your exam timeline</h2><p class="sub rv">Pulled from your Candidate Statement of Entry.</p><div class="ltl rv" id="lp-tl"></div></section>
  <section class="lsec"><div class="cbox rv"><h2 style="margin-bottom:10px">Ready when you are.</h2><p class="mut" style="margin:0 0 22px">Your data stays in your browser. No sign-up needed.</p><button class="btn p l" data-act="enter">Open my dashboard <span data-i="arrow"></span></button></div></section>
- <div class="lfoot">IAL Grind Tracker · Centre 94184 · Good luck, you have this.</div>
+ <div class="lfoot">IAL Grind Tracker 路 Centre 94184 路 Good luck, you have this.</div>
 </div>
 
 <!-- ================= APP ================= -->
@@ -420,7 +534,7 @@ function recs(d){
   else{type='review';min=30;why.push('keep it fresh')}
   if(t.av!=null&&t.av<60)why.push('avg '+Math.round(t.av)+'%');if(t.idle>=3)why.push(t.idle>=7?'untouched for a week+':'untouched '+t.idle+' days');
   min=Math.min(min,Math.floor(budget/5)*5);if(min<25)break;
-  out.push({sub:s.id,type,min,text,why:why.join(' · ')+' · exam in '+t.dd+'d'});budget-=min;t.u*=.35;t.idle=0}
+  out.push({sub:s.id,type,min,text,why:why.join(' 路 ')+' 路 exam in '+t.dd+'d'});budget-=min;t.u*=.35;t.idle=0}
  return out}
 /* ================= QUOTES ================= */
 const QA=['Marks are built in ordinary hours','Nobody regrets a paper they finished','Your final grade is being typed today','Discipline is a quiet kind of speed','Tired is a feeling, progress is a fact','The syllabus is finite and you are not','Small sessions stack into big results','Hard topics are easy topics you have not met enough','Confidence is a receipt for work already done','The exam rewards habit, not mood','Every mistake you log is a mark saved','Slow and daily beats fast and rare'];
@@ -479,59 +593,91 @@ function home(){
  let heat='';for(let i=27;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const m=dayMin(ymd(d));heat+=`<i title="${ymd(d)}: ${m} min" class="${m?'on':''}" style="${m?`opacity:${Math.min(1,.35+m/240)}`:''}"></i>`}
  $('#v-home').innerHTML=`<div class="hero"><span class="pill">${ic('sparkle')}${ph}</span><p class="mut" style="margin:10px 0 0">${pt}</p>
  <h1 style="margin-top:14px">${dd>0?'Days until your first paper':dd===0?'Your first paper is today':'Exam window is open'}</h1>
- <div class="big gt" data-to="${Math.max(dd,0)}">0</div><div class="mut">${fs.n} · ${day(fs.d).toDateString().slice(0,10)} 2027</div>
+ <div class="big gt" data-to="${Math.max(dd,0)}">0</div><div class="mut">${fs.n} 路 ${day(fs.d).toDateString().slice(0,10)} 2027</div>
  <p class="quote">${quote()}</p>
- <div class="form"><button class="btn p" data-act="nav" data-t="today">${ic('check')}Plan today’s goals</button><button class="btn" data-act="nav" data-t="focus">${ic('timer')}Start focus</button><button class="btn g s" data-act="nq">${ic('redo')}New quote</button></div></div>
+ <div class="form"><button class="btn p" data-act="nav" data-t="today">${ic('check')}Plan today鈥檚 goals</button><button class="btn" data-act="nav" data-t="focus">${ic('timer')}Start focus</button><button class="btn g s" data-act="nq">${ic('redo')}New quote</button></div></div>
  <div class="stats"><div class="stat"><div class="si">${ic('flame')}</div><b data-to="${streak()}">0</b><span class="sm mut">day streak</span></div>
  <div class="stat"><div class="si">${ic('file')}</div><b data-to="${totalPapers}">0</b><span class="sm mut">papers done</span></div>
  <div class="stat"><div class="si">${ic('clock')}</div><b>${fmt(tot)}</b><span class="sm mut">total study time</span></div>
  <div class="stat"><div class="si">${ic('target')}</div><b data-to="${S.mist.filter(m=>!m.fixed).length}">0</b><span class="sm mut">open mistakes</span></div></div>
  <div class="row"><div class="card"><h3>${ic('clock')}Today</h3><div style="display:flex;align-items:center;gap:20px;margin-top:14px;flex-wrap:wrap">
   ${ring(120,12,pct,`<b style="font:800 26px 'Bricolage Grotesque'">${Math.round(pct*100)}%</b><span class="sm mut">goals</span>`)}
-  <div><div class="sm mut">Today ends at ${S.set.cut} in</div><div class="clock" id="clk">--:--:--</div><div class="sm mut" style="margin-top:4px">${fmt(dn)} of ${fmt(pl)} planned${pl?'':' · no goals yet'}</div></div></div></div>
+  <div><div class="sm mut">Today ends at ${S.set.cut} in</div><div class="clock" id="clk">--:--:--</div><div class="sm mut" style="margin-top:4px">${fmt(dn)} of ${fmt(pl)} planned${pl?'':' 路 no goals yet'}</div></div></div></div>
  <div class="card"><h3>${ic('flame')}Last 28 days</h3><div class="heat" style="margin-top:14px">${heat}</div></div></div>
- <div class="card"><h3 style="margin-bottom:14px">${ic('book')}Subjects</h3>${SUB.map(s=>{const p=doneP(s.id),d=diff(s.d,t);return`<div class="sbar"><div class="sdot" style="background:${s.c}">${s.id}</div><div style="flex:1;min-width:0"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>${s.n}</b><span class="sm mut">${d>=0?d+' days left':'finished'} · ${CONF[S.conf[s.id]||0]}</span></div><div class="prog" style="margin:7px 0 4px"><i data-w="${Math.min(100,p/S.set.target*100)}" style="background:${s.c}"></i></div><div class="sm mut">${p}/${S.set.target} target papers</div></div></div>`}).join('')}</div>`}
+ <div class="card"><h3 style="margin-bottom:14px">${ic('book')}Subjects</h3>${SUB.map(s=>{const p=doneP(s.id),d=diff(s.d,t);return`<div class="sbar"><div class="sdot" style="background:${s.c}">${s.id}</div><div style="flex:1;min-width:0"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b>${s.n}</b><span class="sm mut">${d>=0?d+' days left':'finished'} 路 ${CONF[S.conf[s.id]||0]}</span></div><div class="prog" style="margin:7px 0 4px"><i data-w="${Math.min(100,p/S.set.target*100)}" style="background:${s.c}"></i></div><div class="sm mut">${p}/${S.set.target} target papers</div></div></div>`}).join('')}</div>`}
 function today(){
  const g=S.goals[vd]||[];R=recs(vd);const pl=planned(vd),dn=g.filter(x=>x.done).reduce((a,x)=>a+x.min,0),pct=pl?dn/pl:0;
  $('#v-today').innerHTML=`<div class="card"><div class="form"><button class="btn s i" data-act="dn" data-n="-1" aria-label="Previous day">${ic('down').replace('<svg','<svg style="transform:rotate(90deg)"')}</button><input type="date" id="vd" value="${vd}"><button class="btn s i" data-act="dn" data-n="1" aria-label="Next day">${ic('down').replace('<svg','<svg style="transform:rotate(-90deg)"')}</button><button class="btn s" data-act="dn" data-n="0">Today</button></div>
  <div style="display:flex;align-items:center;gap:20px;margin:18px 0 14px;flex-wrap:wrap">${ring(92,10,pct,`<b style="font:800 20px 'Bricolage Grotesque'">${Math.round(pct*100)}%</b>`)}
- <div><h2 style="font-size:26px">${vd===todayS()?'Today':day(vd).toDateString()}</h2><p class="sm mut" style="margin:6px 0 0">${fmt(dn)} done of ${fmt(pl)} planned · daily budget ${S.set.hours}h</p></div></div>
- ${g.length?g.map((x,i)=>{const s=sub(x.sub);return`<div class="goal ${x.done?'d':''}" style="animation-delay:${i*.04}s"><input type="checkbox" data-act="tick" data-i="${i}" ${x.done?'checked':''} aria-label="Done"><span class="tag" style="background:${s.c}">${s.id}</span><span class="tx">${ic(TICON[x.type]||'check')} ${TYPES[x.type]||''}${x.text?' – '+esc(x.text):''}</span><input type="number" step="5" min="5" value="${x.min}" data-act="gm" data-i="${i}" aria-label="Minutes"><span class="sm mut">min</span><button class="btn s" data-act="gf" data-i="${i}">${ic('play')}Focus</button><button class="btn s i g" data-act="gx" data-i="${i}" aria-label="Delete">${ic('x')}</button></div>`}).join(''):`<div class="empty">${ic('check')}<div>No goals yet. Accept a suggestion below or add your own.</div></div>`}</div>
+ <div><h2 style="font-size:26px">${vd===todayS()?'Today':day(vd).toDateString()}</h2><p class="sm mut" style="margin:6px 0 0">${fmt(dn)} done of ${fmt(pl)} planned 路 daily budget ${S.set.hours}h</p></div></div>
+ ${g.length?g.map((x,i)=>{const s=sub(x.sub);return`<div class="goal ${x.done?'d':''}" style="animation-delay:${i*.04}s"><input type="checkbox" data-act="tick" data-i="${i}" ${x.done?'checked':''} aria-label="Done"><span class="tag" style="background:${s.c}">${s.id}</span><span class="tx">${ic(TICON[x.type]||'check')} ${TYPES[x.type]||''}${x.text?' 鈥?'+esc(x.text):''}</span><input type="number" step="5" min="5" value="${x.min}" data-act="gm" data-i="${i}" aria-label="Minutes"><span class="sm mut">min</span><button class="btn s" data-act="gf" data-i="${i}">${ic('play')}Focus</button><button class="btn s i g" data-act="gx" data-i="${i}" aria-label="Delete">${ic('x')}</button></div>`}).join(''):`<div class="empty">${ic('check')}<div>No goals yet. Accept a suggestion below or add your own.</div></div>`}</div>
  <div class="card"><h3>${ic('sparkle')}Suggested for you</h3><p class="sm mut" style="margin:6px 0 14px">Ranked by days left, papers remaining and how well you know each subject.</p>
- ${R.length?R.map((r,i)=>`<div class="rec"><span class="tag" style="background:${sub(r.sub).c}">${r.sub}</span><span class="tx">${ic(TICON[r.type])} ${TYPES[r.type]}${r.text?' – '+esc(r.text):''} · ${fmt(r.min)}<br><span class="sm mut">${r.why}</span></span><button class="btn s p" data-act="ar" data-i="${i}">${ic('plus')}Add</button></div>`).join('')+`<button class="btn" data-act="aall">${ic('plus')}Add all suggestions</button>`:`<div class="empty">${ic('trophy')}<div>Your time budget for this day is full, or there is no time left.</div></div>`}</div>
+ ${R.length?R.map((r,i)=>`<div class="rec"><span class="tag" style="background:${sub(r.sub).c}">${r.sub}</span><span class="tx">${ic(TICON[r.type])} ${TYPES[r.type]}${r.text?' 鈥?'+esc(r.text):''} 路 ${fmt(r.min)}<br><span class="sm mut">${r.why}</span></span><button class="btn s p" data-act="ar" data-i="${i}">${ic('plus')}Add</button></div>`).join('')+`<button class="btn" data-act="aall">${ic('plus')}Add all suggestions</button>`:`<div class="empty">${ic('trophy')}<div>Your time budget for this day is full, or there is no time left.</div></div>`}</div>
  <div class="card"><h3 style="margin-bottom:14px">${ic('edit')}Add your own goal</h3><div class="form"><select id="ns">${SUB.map(s=>`<option value="${s.id}">${s.n}</option>`).join('')}<option value="GEN">General</option></select>
  <select id="nt">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select><input type="number" id="nm" step="5" min="5" value="90" aria-label="Minutes"> <span class="mut">min</span>
  <input type="text" id="nx" placeholder="Note (optional)"><button class="btn p" data-act="add">${ic('plus')}Add goal</button></div></div>`}
 function chipCls(p){return !p.st?'':p.sc==null?'s1':p.sc>=80?'g':p.sc>=60?'a':'r'}
-function papers(){$('#v-papers').innerHTML=SUB.map(s=>{const ps=S.papers[s.id];const v=ps.filter(p=>p.sc!=null);return`<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><h3><span class="tag" style="background:${s.c}">${s.code}</span> ${s.n}</h3><select data-act="conf" data-s="${s.id}" aria-label="Revision status">${CONF.map((c,i)=>`<option value="${i}" ${(S.conf[s.id]||0)===i?'selected':''}>${c}</option>`).join('')}</select></div>
- <div class="prog" style="margin:14px 0 6px"><i data-w="${ps.length?doneP(s.id)/ps.length*100:0}"></i></div>
- <p class="sm mut" style="margin:0">${doneP(s.id)} of ${ps.length} done · avg ${v.length?Math.round(v.reduce((a,p)=>a+p.sc,0)/v.length)+'%':'–'} · tap a paper to log it</p>
- <div class="chips">${ps.map((p,i)=>`<button class="chip ${chipCls(p)}" data-act="pp" data-s="${s.id}" data-i="${i}">${esc(p.l)}${p.sc!=null?' · '+p.sc+'%':''}</button>`).join('')}</div>
- <div class="form"><input type="text" id="np-${s.id}" placeholder="Add paper, e.g. Specimen"><button class="btn s" data-act="padd" data-s="${s.id}">${ic('plus')}Add</button></div></div>`}).join('')}
+function papers(){
+ const openBySubject={};
+ $$('#v-papers .paper-subject').forEach(el=>{openBySubject[el.dataset.subject]=[...el.querySelectorAll('.paper-year[open]')].map(y=>y.dataset.year)});
+ const monthOrder={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+ const monthNames={jan:'January',feb:'February',mar:'March',apr:'April',may:'May',jun:'June',jul:'July',aug:'August',sep:'September',oct:'October',nov:'November',dec:'December'};
+ const tile=(sid,p,i,label,year='')=>{
+  const state=!p.st?'Not started':p.sc==null?'Completed':`Score 路 ${p.sc}%`;
+  const mood=!p.st?'is-pending':p.sc==null?'is-done':p.sc>=80?'is-strong':p.sc>=60?'is-mid':'is-low';
+  return `<button class="paper-tile ${mood}" data-act="pp" data-s="${sid}" data-i="${i}" aria-label="${esc(p.l)}: ${state}. Edit paper record">
+   <span class="paper-tile-month">${esc(label)}</span><strong>${year||esc(p.l)}</strong><span class="paper-tile-state">${state}</span>
+  </button>`
+ };
+ $('#v-papers').innerHTML=`<div class="paper-page-intro"><div><span class="eyebrow">PAPER LIBRARY</span><h1>Past paper record</h1><p>Track each sitting, record your score, and see your progress by year.</p></div><div class="paper-intro-mark">${ic('file')}</div></div>
+ ${SUB.map(s=>{
+  const ps=S.papers[s.id],scored=ps.filter(p=>p.sc!=null),complete=doneP(s.id),average=scored.length?Math.round(scored.reduce((a,p)=>a+p.sc,0)/scored.length):null;
+  const groups={},other=[];
+  ps.forEach((p,i)=>{const m=p.l.match(/^([A-Za-z]{3})\s+(\d{4})$/);if(m&&monthOrder[m[1].toLowerCase()]){const yr=m[2];(groups[yr]??=[]).push({p,i,mon:m[1].toLowerCase()})}else other.push({p,i})});
+  const years=Object.keys(groups).sort((a,b)=>+b-(+a)),latest=years[0];
+  const yearCards=years.map(y=>{
+   const entries=groups[y].sort((a,b)=>(monthOrder[a.mon]||0)-(monthOrder[b.mon]||0));
+   const yearDone=entries.filter(x=>x.p.st>0).length;
+   return `<details class="paper-year" data-year="${y}" ${(openBySubject[s.id] ? openBySubject[s.id].includes(y) : y===latest)?'open':''}>
+    <summary class="paper-year-summary"><span class="paper-year-number">${y}</span><span class="paper-year-label">Exam series</span><span class="paper-year-count">${yearDone} / ${entries.length} completed</span><span class="paper-chevron">${ic('down')}</span></summary>
+    <div class="paper-month-grid">${entries.map(x=>tile(s.id,x.p,x.i,monthNames[x.mon]||x.mon,y)).join('')}</div>
+   </details>`
+  }).join('');
+  return `<section class="paper-subject" data-subject="${s.id}">
+   <div class="paper-subject-head"><div class="paper-code" style="--subject-color:${s.c}">${s.code}</div><div class="paper-subject-title"><h3>${s.n}</h3><p>${s.m} minute exam 路 ${ps.length} papers in your library</p></div>
+    <label class="paper-confidence">Revision status<select data-act="conf" data-s="${s.id}" aria-label="${s.n} revision status">${CONF.map((c,i)=>`<option value="${i}" ${(S.conf[s.id]||0)===i?'selected':''}>${c}</option>`).join('')}</select></label>
+   </div>
+   <div class="paper-progress-row"><div class="paper-progress-track"><div class="prog"><i data-w="${ps.length?complete/ps.length*100:0}"></i></div></div><div class="paper-progress-copy"><strong>${complete} / ${ps.length}</strong><span>completed</span></div><div class="paper-average"><span>Average score</span><strong>${average==null?'鈥?:average+'%'}</strong></div></div>
+   <div class="paper-year-list">${yearCards||'<div class="paper-empty">No dated papers yet. Add a paper below to start your record.</div>'}</div>
+   ${other.length?`<div class="paper-extra"><div class="paper-extra-title"><div><b>Additional papers</b><span>Specimen papers and custom entries</span></div><span>${other.length} ${other.length===1?'paper':'papers'}</span></div><div class="paper-month-grid">${other.map(x=>tile(s.id,x.p,x.i,'Custom')).join('')}</div></div>`:''}
+   <div class="paper-add-row"><div><b>Add another paper</b><span>For example, a specimen paper or a custom sitting.</span></div><div class="paper-add-controls"><input type="text" id="np-${s.id}" placeholder="Paper name" aria-label="New paper name for ${s.n}"><button class="btn p" data-act="padd" data-s="${s.id}">${ic('plus')}Add paper</button></div></div>
+  </section>`
+ }).join('')}`
+}
 function stats(){
- const aw={};S.mist.filter(m=>!m.fixed).forEach(m=>{const k=m.sub+' · '+(m.topic||'Unspecified');aw[k]=(aw[k]||0)+1});
+ const aw={};S.mist.filter(m=>!m.fixed).forEach(m=>{const k=m.sub+' 路 '+(m.topic||'Unspecified');aw[k]=(aw[k]||0)+1});
  const top=Object.entries(aw).sort((a,b)=>b[1]-a[1]).slice(0,5),nq=SUB.reduce((a,s)=>a+redoQ(s.id).length,0);
  $('#v-stats').innerHTML=`<div class="card"><h3>${ic('alert')}Mistake log</h3><p class="mut sm" style="margin:6px 0 14px">Log every lost mark. The more specific the point, the better your statistics and daily suggestions.</p>
  <div class="form"><select id="ms">${SUB.map(s=>`<option value="${s.id}">${s.n}</option>`).join('')}</select><select id="mp">${pOpts(SUB[0].id)}</select><input type="text" id="mt" placeholder="Point (e.g. Le Chatelier)"><select id="me">${ETYPES.map(e=>`<option>${e}</option>`).join('')}</select></div>
  <div class="form" style="margin-top:8px"><input type="text" id="md" placeholder="What went wrong, and the correct method" style="flex:1 1 240px"><button class="btn p" data-act="madd">${ic('plus')}Save mistake</button></div></div>
  <div class="stats"><div class="stat"><div class="si">${ic('alert')}</div><b data-to="${S.mist.filter(m=>!m.fixed).length}">0</b><span class="sm mut">open mistakes</span></div><div class="stat"><div class="si">${ic('redo')}</div><b data-to="${nq}">0</b><span class="sm mut">papers to redo</span></div><div class="stat"><div class="si">${ic('check')}</div><b data-to="${S.mist.filter(m=>m.fixed).length}">0</b><span class="sm mut">confirmed fixed</span></div></div>
- ${top.length?`<div class="card"><h3>${ic('target')}Weakest points overall</h3>${top.map(([k,n])=>`<div class="sm" style="margin-top:12px">${esc(k)} <b>×${n}</b><div class="prog" style="margin-top:5px"><i data-w="${n/top[0][1]*100}" style="background:var(--bad)"></i></div></div>`).join('')}</div>`:''}
+ ${top.length?`<div class="card"><h3>${ic('target')}Weakest points overall</h3>${top.map(([k,n])=>`<div class="sm" style="margin-top:12px">${esc(k)} <b>脳${n}</b><div class="prog" style="margin-top:5px"><i data-w="${n/top[0][1]*100}" style="background:var(--bad)"></i></div></div>`).join('')}</div>`:''}
  ${SUB.map(s=>{const sc=S.papers[s.id].filter(p=>p.sc!=null).map(p=>p.sc),av=avg(s.id),w=weakT(s.id),rq=redoQ(s.id),ms=S.mist.filter(m=>m.sub===s.id),et={};mOpen(s.id).forEach(m=>et[m.type]=(et[m.type]||0)+1);
  return`<div class="card"><h3><span class="tag" style="background:${s.c}">${s.id}</span> ${s.n}</h3>
- <div class="row" style="margin-top:12px"><div><div class="sm mut">Average ${av==null?'–':Math.round(av)+'%'} · best ${sc.length?Math.max(...sc):'–'}% · last 8 scores</div><div class="bars">${sc.slice(-8).map((v,k)=>`<i style="height:${Math.max(5,v*.52)}px;animation-delay:${k*.06}s" title="${v}%"></i>`).join('')||'<span class="sm mut">No scores yet. Log them in Papers.</span>'}</div>
- <div class="sm mut" style="margin-top:10px">Error types: ${Object.entries(et).map(([k,n])=>k+' ×'+n).join(', ')||'none open'}</div></div>
- <div><div class="sm mut" style="margin-bottom:4px">Weak points</div>${w.slice(0,4).map(([k,n])=>`<div class="sm">${esc(k)} <b>×${n}</b></div>`).join('')||'<span class="sm mut">Nothing open</span>'}</div></div>
- <h4 style="font-size:16px;margin:16px 0 8px">Redo queue</h4>${rq.length?rq.map(({p,i,n})=>`<div class="rec"><span class="tx">${esc(p.l)} <span class="sm mut">first try ${p.sc==null?'–':p.sc+'%'}${p.rd!=null?' · redo '+p.rd+'%':''} · ${n} open mistake${n===1?'':'s'}</span></span><button class="btn s" data-act="rd" data-s="${s.id}" data-i="${i}">${ic('redo')}Log redo</button></div>`).join(''):'<p class="sm mut" style="margin:0">Nothing to redo. Papers land here when they score under 65% or have unfixed mistakes. A redo of 75% or more confirms the fix.</p>'}
- ${ms.length?`<details><summary class="sm">All mistakes (${ms.length})</summary>${ms.map(m=>`<div class="goal ${m.fixed?'d':''}"><input type="checkbox" data-act="mfix" data-id="${m.id}" ${m.fixed?'checked':''} aria-label="Fixed"><span class="tx">${esc(m.topic||'Unspecified')} · ${m.type}<br><span class="sm mut">${esc(m.paper||'topical')} · ${esc(m.detail)}</span></span><button class="btn s i g" data-act="mdel" data-id="${m.id}" aria-label="Delete">${ic('x')}</button></div>`).join('')}</details>`:''}</div>`}).join('')}`}
+ <div class="row" style="margin-top:12px"><div><div class="sm mut">Average ${av==null?'鈥?:Math.round(av)+'%'} 路 best ${sc.length?Math.max(...sc):'鈥?}% 路 last 8 scores</div><div class="bars">${sc.slice(-8).map((v,k)=>`<i style="height:${Math.max(5,v*.52)}px;animation-delay:${k*.06}s" title="${v}%"></i>`).join('')||'<span class="sm mut">No scores yet. Log them in Papers.</span>'}</div>
+ <div class="sm mut" style="margin-top:10px">Error types: ${Object.entries(et).map(([k,n])=>k+' 脳'+n).join(', ')||'none open'}</div></div>
+ <div><div class="sm mut" style="margin-bottom:4px">Weak points</div>${w.slice(0,4).map(([k,n])=>`<div class="sm">${esc(k)} <b>脳${n}</b></div>`).join('')||'<span class="sm mut">Nothing open</span>'}</div></div>
+ <h4 style="font-size:16px;margin:16px 0 8px">Redo queue</h4>${rq.length?rq.map(({p,i,n})=>`<div class="rec"><span class="tx">${esc(p.l)} <span class="sm mut">first try ${p.sc==null?'鈥?:p.sc+'%'}${p.rd!=null?' 路 redo '+p.rd+'%':''} 路 ${n} open mistake${n===1?'':'s'}</span></span><button class="btn s" data-act="rd" data-s="${s.id}" data-i="${i}">${ic('redo')}Log redo</button></div>`).join(''):'<p class="sm mut" style="margin:0">Nothing to redo. Papers land here when they score under 65% or have unfixed mistakes. A redo of 75% or more confirms the fix.</p>'}
+ ${ms.length?`<details><summary class="sm">All mistakes (${ms.length})</summary>${ms.map(m=>`<div class="goal ${m.fixed?'d':''}"><input type="checkbox" data-act="mfix" data-id="${m.id}" ${m.fixed?'checked':''} aria-label="Fixed"><span class="tx">${esc(m.topic||'Unspecified')} 路 ${m.type}<br><span class="sm mut">${esc(m.paper||'topical')} 路 ${esc(m.detail)}</span></span><button class="btn s i g" data-act="mdel" data-id="${m.id}" aria-label="Delete">${ic('x')}</button></div>`).join('')}</details>`:''}</div>`}).join('')}`}
 function schedule(){const t=todayS(),a=day(S.start),b=day(lastExam()),pr=Math.max(0,Math.min(100,(day(t)-a)/(b-a)*100));
  const ex=[...SUB].sort((x,y)=>x.d.localeCompare(y.d));
- const items=ex.map(s=>({d:s.d,h:`<b>${s.n}</b> <span class="tag" style="background:${s.c}">${s.code}</span><div class="sm mut">PM · ${s.m} min${s.f?' · clash flagged on your statement':''}</div>`}));
+ const items=ex.map(s=>({d:s.d,h:`<b>${s.n}</b> <span class="tag" style="background:${s.c}">${s.code}</span><div class="sm mut">PM 路 ${s.m} min${s.f?' 路 clash flagged on your statement':''}</div>`}));
  const all=items.concat([{d:t,now:1,h:'<b>You are here</b>'}]).sort((x,y)=>x.d.localeCompare(y.d)||(x.now?-1:1));
  $('#v-schedule').innerHTML=`<div class="card"><h3>${ic('cal')}Exam timetable</h3><p class="mut sm" style="margin:6px 0 12px">From your Candidate Statement of Entry (Centre 94184).</p>
  <div style="overflow-x:auto"><table><tr><th>Date</th><th>Paper</th><th>Length</th><th>Left</th></tr>${ex.map(s=>`<tr><td>${s.d.split('-').reverse().join('/')}</td><td>${s.n}${s.f?' '+ic('alert'):''}</td><td>${s.m}m</td><td><b>${diff(s.d,t)}</b> d</td></tr>`).join('')}</table></div>
- <div class="card warn" style="margin:16px 0 0"><b>${ic('alert')} Possible clashes:</b> Chemistry U4 and S2 share the PM of 18 Jan, and D1 and Physics U4 share the PM of 19 Jan. Pearson marks these with “!”. Ask your exam officer how the supervised gap will work.</div></div>
+ <div class="card warn" style="margin:16px 0 0"><b>${ic('alert')} Possible clashes:</b> Chemistry U4 and S2 share the PM of 18 Jan, and D1 and Physics U4 share the PM of 19 Jan. Pearson marks these with 鈥?鈥? Ask your exam officer how the supervised gap will work.</div></div>
  <div class="card"><h3>${ic('flame')}Timeline</h3><div class="sm mut" style="margin-top:6px">Journey progress since ${S.start}</div><div class="prog" style="margin:8px 0 20px"><i data-w="${pr}"></i></div>
- <div class="tl">${all.map(i=>`<div class="${i.now?'now':''}"><span class="sm mut">${day(i.d).toDateString().slice(0,10)} · ${i.now?'today':(diff(i.d,t)<0?'done':diff(i.d,t)+' days')}</span><br>${i.h}</div>`).join('')}</div></div>`}
+ <div class="tl">${all.map(i=>`<div class="${i.now?'now':''}"><span class="sm mut">${day(i.d).toDateString().slice(0,10)} 路 ${i.now?'today':(diff(i.d,t)<0?'done':diff(i.d,t)+' days')}</span><br>${i.h}</div>`).join('')}</div></div>`}
 function focusV(){
  $('#v-focus').innerHTML=`<div class="card"><div class="timerbox"><span class="pill" id="tph">Focus</span>
  <div class="ringw ${T.run?'':''}" id="tring" style="width:min(320px,80vw);height:min(320px,80vw)"><svg viewBox="0 0 320 320" style="width:100%;height:100%"><circle class="ring-bg" cx="160" cy="160" r="148" fill="none" stroke-width="14"/><circle class="ring-fg" id="tfg" cx="160" cy="160" r="148" fill="none" stroke-width="14" stroke-dasharray="929.9" stroke-dashoffset="0" style="transition:stroke-dashoffset 1s linear"/></svg><div class="ct"><div class="timer" id="tm">25:00</div><div class="dots" id="dots"></div></div></div>
@@ -615,9 +761,9 @@ let pendSub='FP1';
 function setTimer(s,gid){clearInterval(T.int);T.ph='f';T.run=0;T.goal=gid||null;T.left=T.total=PD();if(s)pendSub=s;if($('#tsub')){$('#tsub').value=pendSub;$('#tgo').innerHTML=ic('play')+'Start';$('#tnote').textContent=gid?'Linked to a daily goal. It ticks off once its minutes are focused.':''}drawT()}
 function resetTimer(){clearInterval(T.int);T.run=0;T.left=T.total=PD();if($('#tgo'))$('#tgo').innerHTML=ic('play')+'Start';drawT()}
 function drawT(){const tm=$('#tm');
- document.title=T.run?pad(Math.floor(T.left/60))+':'+pad(T.left%60)+' · '+PN[T.ph]:'Jan 2027 IAL Grind Tracker';
+ document.title=T.run?pad(Math.floor(T.left/60))+':'+pad(T.left%60)+' 路 '+PN[T.ph]:'Jan 2027 IAL Grind Tracker';
  if(!tm)return;tm.textContent=pad(Math.floor(T.left/60))+':'+pad(T.left%60);
- $('#tph').textContent=PN[T.ph]+(T.ph==='f'?' · session '+(T.n%4+1)+' of 4':'');
+ $('#tph').textContent=PN[T.ph]+(T.ph==='f'?' 路 session '+(T.n%4+1)+' of 4':'');
  $('#dots').innerHTML=[0,1,2,3].map(k=>`<i class="${k<T.n%4?'on':''}"></i>`).join('');
  const fg=$('#tfg');if(fg){fg.style.strokeDashoffset=CIRC*(1-(T.total?T.left/T.total:0));fg.style.transition=T.run?'stroke-dashoffset 1s linear':'stroke-dashoffset .6s var(--ease)'}
  $('#tring').classList.toggle('runpulse',!!T.run)}
